@@ -39,38 +39,7 @@ I care about code that is modular, maintainable, and practical. My projects are 
 
 ## 📊 GitHub Stats
 
-<!-- Row 1: Main stats + Top Languages -->
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=SAKET-SAURABH-07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-    alt="GitHub Stats"
-    height="170"
-  />
-  &nbsp;&nbsp;
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKET-SAURABH-07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook"
-    alt="Top Languages"
-    height="170"
-  />
-</p>
 
-<!-- Row 2: Streak -->
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=SAKET-SAURABH-07&theme=tokyonight&hide_border=true&ring=06B6D4&fire=4F46E5&currStreakLabel=06B6D4&sideLabels=06B6D4"
-    alt="GitHub Streak"
-    width="55%"
-  />
-</p>
-
-<!-- Row 3: Trophies -->
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=SAKET-SAURABH-07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
-    alt="GitHub Trophies"
-    width="100%"
-  />
-</p>
 
 <!-- Row 4: Contribution graph -->
 <p align="center">
