@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Saket Saurabh - AI/ML Engineer"/>
+<img src="assets/hero.svg" width="100%" alt="Saket Saurabh - AI Engineer"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-SAKET--SAURABH--07-F2C23E?style=for-the-badge&logo=github&logoColor=141414&labelColor=141414)](https://github.com/SAKET-SAURABH-07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-saket--saurabh-2547D0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=141414)](https://www.linkedin.com/in/saket-saurabh-012956291/)
@@ -9,23 +9,39 @@
 
 <img src="assets/about.svg" width="100%" alt="About Saket"/>
 
-<a href="https://github.com/SAKET-SAURABH-07?tab=repositories&q=tactivision"><img src="assets/project-01.svg" width="100%" alt="Project 01 - TactiVision-AI"/></a>
-<a href="https://github.com/SAKET-SAURABH-07?tab=repositories&q=signboard"><img src="assets/project-02.svg" width="100%" alt="Project 02 - Signboard Recognition"/></a>
-<a href="https://github.com/SAKET-SAURABH-07?tab=repositories&q=resume"><img src="assets/project-03.svg" width="100%" alt="Project 03 - Resume Assistant RAG chatbot"/></a>
-<a href="https://github.com/SAKET-SAURABH-07?tab=repositories&q=currency"><img src="assets/project-04.svg" width="100%" alt="Project 04 - Indian Currency Detection"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/Twiggy-Genie"><img src="assets/card-twiggy.svg" width="100%" alt="Twiggy Genie"/></a>
 
-<sub>Also shipped: **SGPA / CGPA Predictor** (5 regression models compared, Streamlit) · **Wine Quality Prediction** (Random Forest + GridSearchCV) · **AI-Based Hiring Prediction** (Scikit-learn)</sub>
+<a href="https://github.com/SAKET-SAURABH-07/MCP-hub"><img src="assets/card-mcp.svg" width="100%" alt="mcp-hub"/></a>
+
+<a href="https://github.com/SAKET-SAURABH-07/Aster-and-Row-customer-support-agent"><img src="assets/card-aster.svg" width="100%" alt="Aster and Row"/></a>
+
+<a href="https://github.com/SAKET-SAURABH-07/PROJECT-HALO"><img src="assets/card-halo.svg" width="100%" alt="Project HALO"/></a>
+
+<a href="https://github.com/SAKET-SAURABH-07/cpu-inference-ollama_lab"><img src="assets/card-cpu.svg" width="100%" alt="CPU Inference Lab"/></a>
+
+<a href="https://github.com/SAKET-SAURABH-07/n8n-ResuMatch-Project-"><img src="assets/card-resumatch.svg" width="100%" alt="ResuMatch"/></a>
+
+<a href="https://github.com/SAKET-SAURABH-07/customer-review-insight-agent"><img src="assets/card-review.svg" width="49%" alt="Review Insight Agent"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/Road_Signs_Detection_HE3"><img src="assets/card-sign.svg" width="49%" alt="Signboard Recognition"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/RL-Environments-Agent-Evaluation-in-Harbor"><img src="assets/card-harbor.svg" width="49%" alt="Agent Eval in Harbor"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/ChatBot-RaG-Project"><img src="assets/card-rag.svg" width="49%" alt="Resume Assistant"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/FaKE-jOB-dETECTION-3skill"><img src="assets/card-fake.svg" width="49%" alt="Fake Job Detector"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/TactiVision-AI"><img src="assets/card-tacti.svg" width="49%" alt="TactiVision-AI"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/FastAPI-Project_MLmodel-deployement"><img src="assets/card-fastapi.svg" width="49%" alt="Housing Price API"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/Geet-Lit"><img src="assets/card-geetlit.svg" width="49%" alt="Geetlit"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/cgpa-predictor"><img src="assets/card-cgpa.svg" width="49%" alt="CGPA Predictor"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/FACE_RECOGNITION_SYSTEM"><img src="assets/card-face.svg" width="49%" alt="Face Attendance"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/object-recognition"><img src="assets/card-object.svg" width="49%" alt="Object Detector"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/pdf-extractor-saket"><img src="assets/card-pdf.svg" width="49%" alt="PDF Text Extractor"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/ANDROID-TEXT-TO-SPEECH-GENERATOR"><img src="assets/card-tts.svg" width="49%" alt="Android Text to Speech"/></a>
+
+<sub>Also shipped: <b>Wine Quality Prediction</b> (Random Forest + GridSearchCV) · <b>AI-Based Hiring Prediction</b> (Scikit-learn)</sub>
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack"/>
 
 <img src="assets/experience.svg" width="100%" alt="Experience and achievements"/>
 
-<br/>
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=SAKET-SAURABH-07&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&bg_color=FBFAF5&border_color=141414&title_color=141414&text_color=333333&icon_color=F26B3A"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKET-SAURABH-07&layout=compact&hide_border=false&bg_color=FBFAF5&border_color=141414&title_color=141414&text_color=333333"/>
-
-<img src="https://streak-stats.demolab.com?user=SAKET-SAURABH-07&background=FBFAF5&border=141414&ring=F26B3A&fire=F2468C&currStreakNum=141414&sideNums=141414&currStreakLabel=F26B3A&sideLabels=141414&dates=666666&stroke=14141433"/>
+<img src="assets/certs.svg" width="100%" alt="Certifications"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SAKET-SAURABH-07/SAKET-SAURABH-07/output/github-snake-dark.svg" />
