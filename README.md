@@ -7,33 +7,40 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-saketcodes07.github.io-F2468C?style=for-the-badge&logo=vercel&logoColor=white&labelColor=141414)](https://saketcodes07.github.io)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-1FA561?style=for-the-badge&logo=gmail&logoColor=white&labelColor=141414)](mailto:nevergiveup0867@gmail.com)
 
+**I'm Saket Saurabh, an AI engineer in Delhi. I build LLM agents, MCP servers and machine learning systems in Python and TypeScript.**
+
+B.Tech in Information Technology (AI & ML) at GTBIT, GGSIPU, 2023–2027. Interned at Vacations Madcap (AI and automation), FlyRank AI (machine learning) and 3Skill (data science).<br/>Open to AI engineer internships in Delhi NCR or remote: [nevergiveup0867@gmail.com](mailto:nevergiveup0867@gmail.com)
+
 <img src="assets/about.svg" width="100%" alt="About Saket"/>
 
-<a href="https://github.com/SAKET-SAURABH-07/Twiggy-Genie"><img src="assets/card-twiggy.svg" width="100%" alt="Twiggy Genie"/></a>
+## Selected projects
 
-<a href="https://github.com/SAKET-SAURABH-07/MCP-hub"><img src="assets/card-mcp.svg" width="100%" alt="mcp-hub"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/Twiggy-Genie"><img src="assets/card-twiggy.svg" width="100%" alt="Twiggy Genie: AI food-ordering agent with an MCP server"/></a>
 
-<a href="https://github.com/SAKET-SAURABH-07/Aster-and-Row-customer-support-agent"><img src="assets/card-aster.svg" width="100%" alt="Aster and Row"/></a>
+**[Twiggy Genie](https://github.com/SAKET-SAURABH-07/Twiggy-Genie)** is an AI agent that orders food in plain language. The web chat and outside assistants share one MCP server with 13 typed tools, and no order is placed without the customer's yes.<br/>TypeScript, PostgreSQL, MCP · **[Try the live app](https://twiggy-genie-p87l.onrender.com)**
 
-<a href="https://github.com/SAKET-SAURABH-07/PROJECT-HALO"><img src="assets/card-halo.svg" width="100%" alt="Project HALO"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/MCP-hub"><img src="assets/card-mcp.svg" width="100%" alt="mcp-hub: permissioned MCP gateway for GitHub, Jira and Slack"/></a>
 
-<a href="https://github.com/SAKET-SAURABH-07/cpu-inference-ollama_lab"><img src="assets/card-cpu.svg" width="100%" alt="CPU Inference Lab"/></a>
+**[mcp-hub](https://github.com/SAKET-SAURABH-07/MCP-hub)** lets AI assistants use GitHub, Jira and Slack, and only do what the user's role allows. Every call is checked and written to an audit log.<br/>Python, MCP, 139 tests, 98% coverage · **[See the demo](https://saket-saurabh-07.github.io/MCP-hub/)**
 
-<a href="https://github.com/SAKET-SAURABH-07/n8n-ResuMatch-Project-"><img src="assets/card-resumatch.svg" width="100%" alt="ResuMatch"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/PROJECT-HALO"><img src="assets/card-halo.svg" width="100%" alt="Project HALO: LSTM autoencoder for unusual river levels"/></a>
 
-<a href="https://github.com/SAKET-SAURABH-07/customer-review-insight-agent"><img src="assets/card-review.svg" width="49%" alt="Review Insight Agent"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/Road_Signs_Detection_HE3"><img src="assets/card-sign.svg" width="49%" alt="Signboard Recognition"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/RL-Environments-Agent-Evaluation-in-Harbor"><img src="assets/card-harbor.svg" width="49%" alt="Agent Eval in Harbor"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/ChatBot-RaG-Project"><img src="assets/card-rag.svg" width="49%" alt="Resume Assistant"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/FaKE-jOB-dETECTION-3skill"><img src="assets/card-fake.svg" width="49%" alt="Fake Job Detector"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/TactiVision-AI"><img src="assets/card-tacti.svg" width="49%" alt="TactiVision-AI"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/FastAPI-Project_MLmodel-deployement"><img src="assets/card-fastapi.svg" width="49%" alt="Housing Price API"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/Geet-Lit"><img src="assets/card-geetlit.svg" width="49%" alt="Geetlit"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/cgpa-predictor"><img src="assets/card-cgpa.svg" width="49%" alt="CGPA Predictor"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/FACE_RECOGNITION_SYSTEM"><img src="assets/card-face.svg" width="49%" alt="Face Attendance"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/object-recognition"><img src="assets/card-object.svg" width="49%" alt="Object Detector"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/pdf-extractor-saket"><img src="assets/card-pdf.svg" width="49%" alt="PDF Text Extractor"/></a>
-<a href="https://github.com/SAKET-SAURABH-07/ANDROID-TEXT-TO-SPEECH-GENERATOR"><img src="assets/card-tts.svg" width="49%" alt="Android Text to Speech"/></a>
+**[Project HALO](https://github.com/SAKET-SAURABH-07/PROJECT-HALO)** is a team project that spots unusual river levels with an LSTM autoencoder. On held-out UK data it caught 22 of 26 proxy events, with a median lead time of 13 hours and about 5 false alerts a year.<br/>PyTorch, FastAPI, WebSocket
+
+<a href="https://github.com/SAKET-SAURABH-07/cpu-inference-ollama_lab"><img src="assets/card-cpu.svg" width="100%" alt="CPU Inference Lab: LLM speed on a desktop CPU"/></a>
+
+**[CPU Inference Lab](https://github.com/SAKET-SAURABH-07/cpu-inference-ollama_lab)** measures how fast a small LLM runs on an ordinary desktop CPU. Predictions are written before each run, and the wrong one stays on the page.<br/>llama.cpp, Qwen2.5-0.5B, Python
+
+## More projects
+
+<a href="https://github.com/SAKET-SAURABH-07/n8n-ResuMatch-Project-"><img src="assets/card-resumatch.svg" width="49%" alt="ResuMatch: resume matching workflow in n8n"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/customer-review-insight-agent"><img src="assets/card-review.svg" width="49%" alt="Review Insight Agent: app review analysis with complaint alerts"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/Road_Signs_Detection_HE3"><img src="assets/card-sign.svg" width="49%" alt="Signboard Recognition: road sign detection with YOLOv8"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/RL-Environments-Agent-Evaluation-in-Harbor"><img src="assets/card-harbor.svg" width="49%" alt="Agent Eval in Harbor: bug-fixing task for testing AI agents"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/FaKE-jOB-dETECTION-3skill"><img src="assets/card-fake.svg" width="49%" alt="Fake Job Detector: job posting classifier that runs in the browser"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/TactiVision-AI"><img src="assets/card-tacti.svg" width="49%" alt="TactiVision-AI: football player tracking and team detection"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/FastAPI-Project_MLmodel-deployement"><img src="assets/card-fastapi.svg" width="49%" alt="Housing Price API: Random Forest model served with FastAPI"/></a>
+<a href="https://github.com/SAKET-SAURABH-07/Geet-Lit"><img src="assets/card-geetlit.svg" width="49%" alt="Geetlit: LeetCode solution log that syncs to GitHub"/></a>
 
 <sub>Also shipped: <b>Wine Quality Prediction</b> (Random Forest + GridSearchCV) · <b>AI-Based Hiring Prediction</b> (Scikit-learn)</sub>
 
